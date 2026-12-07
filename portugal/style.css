@@ -1,17 +1,20 @@
 nav{
-  padding:5px
+  padding:5px;
+  display:flex;
+  flex:1;
 }
 nav a{
-  color:black;
+  color:white;
   margin:0 10px 0 10px;
-  display:inline-block;
   width:18%;
   text-align:center;
 }
-
+body{
+  background-image: url("likewhoknew.png");
+}
 /* Challenge 7: Make the font for all elements Arial */
 *{
-  font-family: Arial;
+  font-family:'Franklin Gothic Medium';
 }
 /* Challenge 8: Remove the underline for all hyperlinks */
 a{
@@ -19,16 +22,17 @@ a{
 }
 /* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
 nav a:hover{
-  border-bottom: 2px solid black;
+  border-bottom: 2px solid white;
   transition: 1s;
 }
 /* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
 .banner{
-
+  color:white;
+  font-size: 30px;
 }
 /* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
 .main {
   font-size: 20px;
-  color: rgb(100, 100, 100);
+  color: white;
 }
 
