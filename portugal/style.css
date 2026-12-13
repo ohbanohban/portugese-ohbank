@@ -9,9 +9,6 @@ nav a{
   width: 20%;
   text-align: center;
 }
-9body{
-  background-color: rgb(150, 80, 80);
-}
 
 h1{
   font-family:'Montserrat';
@@ -38,6 +35,11 @@ p {
   color: white;
   max-width: 1530px;
   margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
 }
 a{
   text-decoration: none;
@@ -66,5 +68,6 @@ nav a:hover {
 .main {
   font-size: 20px;
   color: white;
+  
 }
 
