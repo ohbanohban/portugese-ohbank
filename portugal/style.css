@@ -40,6 +40,8 @@ p {
   gap: 25px;
 }
 
+*{
+  background-color:rgb(143, 75, 75);
 }
 a{
   text-decoration: none;
