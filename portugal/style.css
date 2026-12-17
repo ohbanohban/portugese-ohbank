@@ -72,4 +72,13 @@ nav a:hover {
   color: white;
   
 }
+footer{
+  color: rgb(29, 100, 35);
+  text-align: center;
+  border: 5px solid white ;
+  border-radius: 7px;
+  background-color: white;
+  max-width: 1530px;
+  margin: 0 auto;
+}
 
